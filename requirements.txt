@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+ultralytics
+numpy
+torch
+onnx
+onnxruntime
